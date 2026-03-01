@@ -2,6 +2,9 @@
 tasks = []
 
 def add_task(task):
+    if not task.strip():
+        print("Cannot add an empty task.")
+        return
     tasks.append(task)
     print(f'Task "{task}" added.')
     
